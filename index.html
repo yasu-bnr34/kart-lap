@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>カート計測 2a（実機測定用）</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span id="count">読込中</span>
+      <span id="wake"></span>
+      <button id="open" type="button">記録を見る</button>
+    </header>
+    <section id="rows"></section>
+    <footer id="last"></footer>
+  </main>
+
+  <div id="panel" hidden>
+    <div class="bar">
+      <button id="copy" type="button">コピー</button>
+      <button id="clear" type="button">消去</button>
+      <button id="close" type="button">閉じる</button>
+    </div>
+    <p id="msg"></p>
+    <ol id="list" reversed></ol>
+    <textarea id="json" readonly aria-label="記録のJSON"></textarea>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
